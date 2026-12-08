@@ -12,7 +12,7 @@
 }:
 
 let
-  version = "1.2.58+191830.dd993d4e13df";
+  version = "1.2.62+022721.d10e7ab83dc9";
 
   # Platform mapping (Nix system -> Snowflake platform naming)
   platformMap = {
@@ -26,10 +26,10 @@ let
 
   # SHA256 hashes per platform
   hashes = {
-    "darwin-arm64" = "72c32c9e99cd48f540f28fd08fc84bdacf8642e16bc0849ecba445effd6c8408";
-    "darwin-amd64" = "9c91c2e32b90e3865fb34f178541e5236a610e5036d0158cbc030c31567405cc";
-    "linux-amd64" = "af30ee47258ee9d86c0c8d13daa29d3b16716a218def5d0a9a5dc23e8bf9f2bc";
-    "linux-arm64" = "e2ff3d9d32733c5f5a4ecf87c5ce41b2539144b4edb07520ce0f77dbe03f43dd";
+    "darwin-arm64" = "22b4b70c1aba0fd110c51699e235521fa52f5f2da2ebed6b2e157205b5119ef7";
+    "darwin-amd64" = "1c32124ca5e921ed869dfc9191f9e71ae97305e0be90e0f1958dd59caa684312";
+    "linux-amd64" = "3fde1282002e5303fbf2494aa9db8d739bde04a17472b68739adefdc4f6fa826";
+    "linux-arm64" = "c6b2ff378c739ecd58e313436e55907ebbe257d68236586e8d78f20426193144";
   };
 
   # URL encode the version (replace + with %2B)
